@@ -1,0 +1,101 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Tech Titan Laptop Pro",
+      "category": "Electronics",
+      "price": 1299.99,
+      "description": "High-performance laptop with latest Intel processor, 16GB RAM, and 512GB SSD. Perfect for professionals and gamers.",
+      "image": "/images/laptop-pro.jpg",
+      "stock": 25,
+      "featured": true,
+      "specifications": {
+        "processor": "Intel Core i7-12700H",
+        "memory": "16GB DDR4",
+        "storage": "512GB NVMe SSD",
+        "display": "15.6\" FHD IPS",
+        "graphics": "NVIDIA RTX 3060"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Audio",
+      "price": 199.99,
+      "description": "Premium wireless headphones with active noise cancellation and 30-hour battery life.",
+      "image": "/images/headphones.jpg",
+      "stock": 50,
+      "featured": true,
+      "specifications": {
+        "connectivity": "Bluetooth 5.0",
+        "battery": "30 hours",
+        "noise_cancellation": "Active ANC",
+        "weight": "250g"
+      }
+    },
+    {
+      "id": 3,
+      "name": "4K Ultra HD Monitor",
+      "category": "Electronics",
+      "price": 399.99,
+      "description": "27-inch 4K monitor with HDR support and USB-C connectivity. Ideal for creative professionals.",
+      "image": "/images/monitor-4k.jpg",
+      "stock": 15,
+      "featured": false,
+      "specifications": {
+        "size": "27 inches",
+        "resolution": "3840x2160",
+        "refresh_rate": "60Hz",
+        "connectivity": "USB-C, HDMI, DisplayPort"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Gaming Keyboard",
+      "category": "Gaming",
+      "price": 149.99,
+      "description": "RGB backlit mechanical keyboard with Cherry MX switches and programmable keys.",
+      "image": "/images/keyboard.jpg",
+      "stock": 30,
+      "featured": false,
+      "specifications": {
+        "switches": "Cherry MX Blue",
+        "backlight": "RGB",
+        "connectivity": "USB-A",
+        "layout": "Full Size"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Smartphone Pro Max",
+      "category": "Mobile",
+      "price": 999.99,
+      "description": "Latest flagship smartphone with triple camera system and 5G connectivity.",
+      "image": "/images/smartphone.jpg",
+      "stock": 40,
+      "featured": true,
+      "specifications": {
+        "storage": "256GB",
+        "camera": "48MP Triple System",
+        "display": "6.7\" OLED",
+        "connectivity": "5G, Wi-Fi 6"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "price": 299.99,
+      "description": "Premium ergonomic office chair with lumbar support and adjustable height.",
+      "image": "/images/office-chair.jpg",
+      "stock": 20,
+      "featured": false,
+      "specifications": {
+        "material": "Mesh and Fabric",
+        "weight_capacity": "300 lbs",
+        "height_adjustment": "Yes",
+        "lumbar_support": "Adjustable"
+      }
+    }
+  ]
+}
